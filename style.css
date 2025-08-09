@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf6ef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #fff5eb;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 320px;
+}
+
+h1, h2 {
+    color: #d35400;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+button {
+    background: #ff6b35;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #e85c2d;
+}
+
+.btn-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    background: #fce1ce;
+    border: 1px solid #e2b9a1;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn.correct {
+    background: #b8f2b0;
+}
+
+.btn.wrong {
+    background: #f9b0b0;
+}
+
+.btn:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+.hide {
+    display: none;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* meta area with progress and score */
+.quiz-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    min-width: 90px;
+}
+
+#progress {
+    font-size: 14px;
+    color: #555;
+}
+
+#score-display {
+    font-size: 13px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Result colors */
+.low-score {
+    color: red;
+}
+
+.medium-score {
+    color: orange;
+}
+
+.high-score {
+    color: green;
+}
